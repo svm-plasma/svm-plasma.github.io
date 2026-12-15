@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Engineering portfolio of Saeed Valdivia Munoz — mechanical design, aerospace research, CAD, and prototyping." />
+  <title>Saeed Valdivia Munoz | Engineering Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home">SVM<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#work">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a class="nav-cta" href="#contact">Contact <span>↗</span></a>
+    </nav>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> MECHANICAL ENGINEERING · AEROSPACE</div>
+        <h1>Designing ideas<br>into <em>real hardware.</em></h1>
+        <p class="hero-lede">I'm Saeed Valdivia Munoz, a mechanical engineering student at Oregon State University focused on aerospace systems, mechanical design, and hands-on prototyping.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#work">Explore my work <span>↓</span></a>
+          <a class="text-link" href="#contact">Get in touch <span>↗</span></a>
+        </div>
+        <div class="hero-meta">
+          <div><span class="meta-label">CURRENTLY</span><strong>Oregon State University</strong></div>
+          <div><span class="meta-label">FOCUS</span><strong>Design · Analysis · Build</strong></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-grid"></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-chip chip-top">ENGINEERING / 2026</div>
+        <div class="hero-chip chip-bottom">FROM CONCEPT TO PROTOTYPE</div>
+        <img src="assets/image14.png" alt="CAD rendering of a Hall-effect thruster design" class="hero-model">
+        <div class="visual-index">01 <span>/</span> 04</div>
+      </div>
+      <div class="scroll-cue"><span></span> SCROLL TO EXPLORE</div>
+    </section>
+
+    <section class="intro-strip">
+      <p>Curious by nature. Hands-on by choice.</p>
+      <div class="strip-tags"><span>MECHANICAL DESIGN</span><i></i><span>AEROSPACE</span><i></i><span>PROTOTYPING</span></div>
+    </section>
+
+    <section class="section work-section" id="work">
+      <div class="section-heading">
+        <div><div class="eyebrow">SELECTED WORK / 01—04</div><h2>Projects built<br>with <em>purpose.</em></h2></div>
+        <p class="section-note">A selection of engineering work spanning electric propulsion research, fluid systems, product design, and early technical exploration.</p>
+      </div>
+
+      <article class="project project-featured">
+        <div class="project-image dark-image">
+          <img src="assets/image14.png" alt="Hall-effect thruster CAD model, second iteration">
+          <span class="image-caption">CAD / HALL-EFFECT THRUSTER V2</span>
+        </div>
+        <div class="project-info">
+          <div class="project-number">01 / ELECTRIC PROPULSION</div>
+          <h3>Hall-Effect<br>Thruster Design</h3>
+          <p>Developed iterative CAD models of a Hall-effect thruster and worked through the geometry and scaling considerations needed to move from an initial concept toward a more defined design.</p>
+          <div class="project-details">
+            <div><span>ROLE</span><strong>Undergraduate Research Assistant</strong></div>
+            <div><span>TOOLS</span><strong>Siemens NX · Technical calculations</strong></div>
+            <div><span>WORK</span><strong>CAD iteration · Geometry · Research</strong></div>
+          </div>
+          <button class="details-toggle" data-target="thruster-details" aria-expanded="false">Project details <span>＋</span></button>
+          <div class="extra-details" id="thruster-details">
+            <p><strong>Design development:</strong> The first iteration explored a medium-sized thruster geometry. A later iteration used a 25.4 mm reference length, a 3.81 mm channel width, a d/b ratio of 6, and a 76.2 mm overall diameter.</p>
+            <p><strong>Engineering research:</strong> Surveyed candidate magnetic-core materials, including HIPERCO 50A, 1020 steel, M-19 electrical steel, and high-purity soft iron, considering magnetic properties, machinability, and availability.</p>
+            <div class="gallery"><img src="assets/image10.png" alt="Thruster CAD in Siemens NX"><img src="assets/image13.png" alt="Thruster technical drawing"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project project-reverse">
+        <div class="project-image pale-image">
+          <img src="assets/image25.png" alt="Propellant flow diagram showing two mass flow controllers and three gas lines">
+          <span class="image-caption">SYSTEM ARCHITECTURE / FLOW DESIGN</span>
+        </div>
+        <div class="project-info">
+          <div class="project-number">02 / PROPULSION TEST SYSTEMS</div>
+          <h3>Propellant Delivery<br>Cart Redesign</h3>
+          <p>Redesigned a laboratory propellant delivery system around two mass flow controllers and three propellants. The selected architecture supports simultaneous delivery of two different propellants without cross-mixing.</p>
+          <div class="project-details">
+            <div><span>ROLE</span><strong>Undergraduate Research Assistant</strong></div>
+            <div><span>TOOLS</span><strong>Siemens NX · Flow diagrams · BOM</strong></div>
+            <div><span>RESULT</span><strong>~30% component-cost reduction</strong></div>
+          </div>
+          <button class="details-toggle" data-target="cart-details" aria-expanded="false">Project details <span>＋</span></button>
+          <div class="extra-details" id="cart-details">
+            <p>Compared alternative plumbing layouts, balancing component count against operating capability. The final concept uses separate gas paths and manifolds to prevent cross-mixing while enabling two propellants to run simultaneously.</p>
+            <p>The redesign reduced the component estimate from approximately $10,564 to $7,285, a savings of about $3,280. The estimate excludes the propellant tanks.</p>
+            <div class="gallery"><img src="assets/image21.png" alt="Propellant system flow diagram"><img src="assets/image20.png" alt="CAD assembly of propellant tank cart"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-image pale-image bracket-image">
+          <img src="assets/image35.png" alt="CAD model of custom mass flow controller mounting bracket">
+          <span class="image-caption">MECHANICAL DESIGN / ITERATION 02</span>
+        </div>
+        <div class="project-info">
+          <div class="project-number">03 / MECHANICAL DESIGN</div>
+          <h3>Custom MFC<br>Mounting Bracket</h3>
+          <p>Designed a custom mounting bracket using an existing optical-board drawing as the dimensional reference. The second iteration introduced a tight slide-in fit and additional lower supports to resist rotational forces.</p>
+          <div class="project-details">
+            <div><span>ROLE</span><strong>Mechanical design</strong></div>
+            <div><span>TOOLS</span><strong>CAD · Engineering drawings</strong></div>
+            <div><span>PROCESS</span><strong>Dimensioning · Iteration · Fit</strong></div>
+          </div>
+          <button class="details-toggle" data-target="bracket-details" aria-expanded="false">Project details <span>＋</span></button>
+          <div class="extra-details" id="bracket-details">
+            <p>Replicated the existing optical board dimensions from a drawing supplied by the research group, then developed a mounting concept and refined the design to improve fit and support.</p>
+            <div class="gallery"><img src="assets/image34.png" alt="First mounting bracket CAD iteration"><img src="assets/image36.png" alt="Top view of mounting bracket CAD"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project project-reverse swiftlock">
+        <div class="project-image swiftlock-image">
+          <div class="swiftlock-mark">S<span>↗</span></div>
+          <span class="image-caption">INDEPENDENT PRODUCT DESIGN</span>
+        </div>
+        <div class="project-info">
+          <div class="project-number">04 / ENTREPRENEURSHIP & PRODUCT DESIGN</div>
+          <h3>SwiftLock<br>Magnetic Buckle</h3>
+          <p>An independently developed magnetic belt-buckle concept designed to make fastening and release easier for people with limited hand dexterity, supporting greater independence and simpler caregiver assistance.</p>
+          <div class="gallery swiftlock-gallery"><img src="assets/swiftlock-design-iterations.jpg" alt="SwiftLock prototype design iterations showing different buckle bodies and release levers"><img src="assets/swiftlock-wearable-prototype.jpg" alt="SwiftLock wearable belt prototype"></div>
+          <p class="swiftlock-link"><a href="https://www.swiftlock.org/" target="_blank" rel="noopener">Explore the SwiftLock project website ↗</a></p>
+          <div class="project-details">
+            <div><span>ROLE</span><strong>Founder · Product Designer</strong></div>
+            <div><span>TOOLS</span><strong>Fusion 360 · 3D printing · Prototyping</strong></div>
+            <div><span>PROCESS</span><strong>Four design iterations · User feedback</strong></div>
+          </div>
+          <p class="small-note">Prototype photographs show physical development and design iteration. Patent status and public technical details should be confirmed before publication.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="experience-section" id="experience">
+      <div class="section experience-inner">
+        <div class="eyebrow">WHERE I WORK / 02</div>
+        <h2>Learning by<br><em>building.</em></h2>
+        <div class="experience-card">
+          <div class="exp-date">NOV 2025 — PRESENT</div>
+          <div class="exp-main">
+            <h3>Undergraduate Research Assistant</h3>
+            <p class="exp-org">Wirz Research Group · Plasma, Energy, & Space Propulsion Lab</p>
+            <p>Contribute to electric propulsion research through mechanical design, CAD development, component research, and the design of laboratory hardware and test-system components.</p>
+            <div class="skill-pills"><span>Siemens NX</span><span>COMSOL</span><span>Mechanical CAD</span><span>Prototyping</span><span>System Design</span></div>
+          </div>
+        </div>
+        <div class="experience-card">
+          <div class="exp-date">PRE-UNIVERSITY</div>
+          <div class="exp-main">
+            <h3>Engineering & Aerospace Sciences Academy</h3>
+            <p class="exp-org">McMinnville High School</p>
+            <p>Built an early foundation in engineering through hands-on projects, robotics, mechanical exploration, and collaborative problem-solving.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="about-left"><div class="eyebrow">A LITTLE ABOUT ME / 03</div><h2>Engineer in<br>progress. <em>Always.</em></h2></div>
+      <div class="about-right">
+        <p class="about-lede">I'm a mechanical engineering student at Oregon State University with an aerospace focus. I enjoy the full process of engineering: understanding a problem, developing a design, working through constraints, and seeing an idea become something tangible.</p>
+        <p>My interests center on mechanical design, electric propulsion, spacecraft systems, and practical hardware development. I'm especially drawn to work where design and manufacturing are closely connected.</p>
+        <div class="capability-grid">
+          <div><span>01</span><strong>CAD & Design</strong><small>Siemens NX · Fusion 360</small></div>
+          <div><span>02</span><strong>Analysis</strong><small>COMSOL · Engineering calculations</small></div>
+          <div><span>03</span><strong>Build & Test</strong><small>Prototyping · Lab hardware</small></div>
+          <div><span>04</span><strong>Collaboration</strong><small>Research · Team projects</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section contact-inner">
+        <div class="eyebrow">HAVE A PROJECT IN MIND? / 04</div>
+        <h2>Let's make<br><em>something work.</em></h2>
+        <p>I'm interested in connecting with engineering teams and learning about internship opportunities.</p>
+        <a class="button button-light" href="mailto:saeedvaldivia2525@gmail.com">Email me <span>↗</span></a>
+        <div class="contact-foot"><span>SAEED VALDIVIA MUNOZ</span><span>OREGON STATE UNIVERSITY · MECHANICAL ENGINEERING</span><span>© 2026</span></div>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
